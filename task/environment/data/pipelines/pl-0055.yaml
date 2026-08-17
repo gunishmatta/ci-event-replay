@@ -1,0 +1,13 @@
+pipeline: pl-0055
+stages: [build, test]
+jobs:
+  build:
+    stage: build
+    needs: []
+    allow_failure: false
+    retry: 0
+  test:
+    stage: test
+    needs: [build]
+    allow_failure: false
+    retry: 2

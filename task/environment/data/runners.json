@@ -1,0 +1,26 @@
+{
+  "runner-0": {
+    "class": "standard"
+  },
+  "runner-1": {
+    "class": "premium"
+  },
+  "runner-2": {
+    "class": "standard"
+  },
+  "runner-3": {
+    "class": "standard"
+  },
+  "runner-4": {
+    "class": "burst"
+  },
+  "runner-5": {
+    "class": "premium"
+  },
+  "runner-6": {
+    "class": "standard"
+  },
+  "runner-7": {
+    "class": "burst"
+  }
+}

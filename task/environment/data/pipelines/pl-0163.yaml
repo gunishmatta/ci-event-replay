@@ -1,0 +1,18 @@
+pipeline: pl-0163
+stages: [build, test, deploy]
+jobs:
+  build:
+    stage: build
+    needs: []
+    allow_failure: false
+    retry: 0
+  test:
+    stage: test
+    needs: [build]
+    allow_failure: false
+    retry: 2
+  deploy:
+    stage: deploy
+    needs: [test]
+    allow_failure: false
+    retry: 0
