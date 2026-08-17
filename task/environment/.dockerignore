@@ -1,0 +1,9 @@
+# Keep the build context minimal and reproducible. Only data/ is COPYed into
+# the image; everything below is OS/editor/Python cruft that must never enter it.
+.DS_Store
+**/.DS_Store
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.swp

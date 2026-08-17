@@ -1,0 +1,33 @@
+pipeline: pl-0039
+stages: [reconcile]
+jobs:
+  task_00:
+    stage: reconcile
+    needs: []
+    allow_failure: false
+    retry: 0
+  task_01:
+    stage: reconcile
+    needs: []
+    allow_failure: false
+    retry: 0
+  task_02:
+    stage: reconcile
+    needs: []
+    allow_failure: false
+    retry: 0
+  task_03:
+    stage: reconcile
+    needs: []
+    allow_failure: false
+    retry: 0
+  task_04:
+    stage: reconcile
+    needs: []
+    allow_failure: false
+    retry: 0
+  task_05:
+    stage: reconcile
+    needs: []
+    allow_failure: false
+    retry: 0

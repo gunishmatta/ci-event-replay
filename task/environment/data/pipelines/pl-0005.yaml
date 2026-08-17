@@ -1,0 +1,23 @@
+pipeline: pl-0005
+stages: [build, test, package, deploy]
+jobs:
+  build:
+    stage: build
+    needs: []
+    allow_failure: false
+    retry: 0
+  test:
+    stage: test
+    needs: [build]
+    allow_failure: false
+    retry: 0
+  package:
+    stage: package
+    needs: [test]
+    allow_failure: false
+    retry: 0
+  deploy:
+    stage: deploy
+    needs: [package]
+    allow_failure: false
+    retry: 0

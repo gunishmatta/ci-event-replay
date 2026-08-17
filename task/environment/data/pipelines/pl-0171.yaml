@@ -1,0 +1,23 @@
+pipeline: pl-0171
+stages: [build, test]
+jobs:
+  build:
+    stage: build
+    needs: []
+    allow_failure: false
+    retry: 0
+  flaky:
+    stage: test
+    needs: [build]
+    allow_failure: true
+    retry: 0
+  report:
+    stage: test
+    needs: [flaky]
+    allow_failure: false
+    retry: 0
+  unit:
+    stage: test
+    needs: [build]
+    allow_failure: false
+    retry: 0
